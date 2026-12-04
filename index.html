@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plamínek – ručně vyráběné svíčky</title>
+<style>
+  :root { --bg:#faf6f0; --ink:#2b2420; --accent:#c4793a; --soft:#efe5d8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, "Times New Roman", serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+  header { padding:1.2rem 2rem; display:flex; justify-content:space-between; align-items:center; }
+  header b { font-size:1.4rem; }
+  header a { color:var(--ink); margin-left:1.2rem; text-decoration:none; font-family:system-ui,sans-serif; font-size:.95rem; }
+  .hero { text-align:center; padding:5rem 1.5rem 4rem; }
+  .flame { font-size:4rem; }
+  .hero h1 { font-size:clamp(2rem,5vw,3.4rem); font-weight:normal; margin:.5rem 0 1rem; }
+  .hero p { max-width:34rem; margin:0 auto 2rem; font-size:1.15rem; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; padding:.85rem 1.8rem; border-radius:999px; text-decoration:none; font-family:system-ui,sans-serif; }
+  section { padding:3.5rem 1.5rem; max-width:60rem; margin:0 auto; }
+  h2 { text-align:center; font-weight:normal; font-size:2rem; margin-bottom:2rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); gap:1.5rem; }
+  .card { background:var(--soft); padding:1.8rem; border-radius:14px; }
+  .card h3 { font-weight:normal; margin-bottom:.4rem; }
+  .price { color:var(--accent); font-family:system-ui,sans-serif; margin-top:.6rem; }
+  .contact { text-align:center; }
+  footer { text-align:center; padding:2rem; font-size:.85rem; opacity:.6; font-family:system-ui,sans-serif; }
+</style>
+</head>
+<body>
+<header>
+  <b>🕯️ Plamínek</b>
+  <nav><a href="#nabidka">Nabídka</a><a href="#kontakt">Kontakt</a></nav>
+</header>
+
+<div class="hero">
+  <div class="flame">🕯️</div>
+  <h1>Svíčky ručně odlévané s láskou</h1>
+  <p>Ze sójového vosku, s bavlněným knotem a jemnou vůní. Každá svíčka je originál z naší malé dílny.</p>
+  <a class="btn" href="#nabidka">Prohlédnout nabídku</a>
+</div>
+
+<section id="nabidka">
+  <h2>Naše svíčky</h2>
+  <div class="grid">
+    <div class="card"><h3>Levandulový klid</h3><p>Uklidňující vůně levandule na dlouhé večery.</p><div class="price">290 Kč</div></div>
+    <div class="card"><h3>Vanilka &amp; dřevo</h3><p>Hřejivá kombinace pro zimní dny u knížky.</p><div class="price">320 Kč</div></div>
+    <div class="card"><h3>Svíčka na přání</h3><p>Vyberete vůni, barvu i nádobku. Ideální jako dárek.</p><div class="price">od 390 Kč</div></div>
+  </div>
+</section>
+
+<section id="kontakt" class="contact">
+  <h2>Napište nám</h2>
+  <p>Objednávky a dotazy na <a href="mailto:ahoj@plaminek.cz">ahoj@plaminek.cz</a></p>
+</section>
+
+<footer>© 2026 Plamínek · testovací web</footer>
+</body>
+</html>
